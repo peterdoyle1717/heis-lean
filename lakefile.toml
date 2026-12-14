@@ -1,4 +1,4 @@
-name = "Holt"
+name = "Heisenberg"
 version = "0.1.0"
 keywords = ["math"]
 defaultTargets = ["Heisenberg"]
@@ -7,11 +7,9 @@ defaultTargets = ["Heisenberg"]
 pp.unicode.fun = true # pretty-prints `fun a ↦ b`
 relaxedAutoImplicit = false
 
-# Mainline: the general-n half-transitivity proof lives in the Heisenberg library
-# (root Heisenberg.lean). It is core Lean 4, no Mathlib. The accepted trust base is
-# the three foundational axioms plus seven native_decide certificates from the
-# red-neighbour gate. The Holt library is the earlier n=3 finite-enumeration
-# exploration and remains buildable with `lake build Holt`.
+# Core Lean 4, no Mathlib. The trust base (the three foundational axioms plus the
+# native_decide certificates) is listed in README.md. The Holt library is the earlier
+# n=3 finite-enumeration exploration and remains buildable with `lake build Holt`.
 #
 # To add Mathlib, restore the require block below:
 #
@@ -31,8 +29,7 @@ roots = ["Heisenberg"]
 name = "Extraspecial"
 roots = ["Extraspecial"]
 
-# Census: the classification over all H-normal lattices (June 2026 campaign,
-# notes/PLAN_SUBHOLO_M5.md), plus Census/Order2.lean.
+# Census: the classification over all H-normal lattices, plus Census/Order2.lean.
 [[lean_lib]]
 name = "Census"
 roots = ["Census"]

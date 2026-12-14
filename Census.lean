@@ -1,4 +1,4 @@
--- Root module for the `Census` library (PLAN_SUBHOLO_M5 campaign).
+-- Root module for the `Census` library.
 import Census.Basic
 import Census.Cardinality
 import Census.Words
